@@ -15,7 +15,8 @@ third_party {
   identifier {
     type: "Git"
     value: "https://github.com/gturri/aXMLRPC.git"
-    version: "aXMLRPC-1.17.0"
+    version: "5e6c6bf486cc959795e33bc4c17bf3d7419d600d"
+    closest_version: "aXMLRPC-1.17.0"
     primary_source: true
   }
 }
